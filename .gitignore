@@ -1,0 +1,78 @@
+# ================================
+# Maven / Build
+# ================================
+
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+.kotlin
+*.jar
+*.war
+*.ear
+*.class
+
+### IntelliJ IDEA ###
+.idea/modules.xml
+.idea/jarRepositories.xml
+.idea/compiler.xml
+.idea/libraries/
+*.iws
+*.iml
+*.ipr
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+
+### Mac OS ###
+.DS_Store
+
+# Maven wrapper (KEEP wrapper jar, ignore others if needed)
+.mvn/
+mvnw
+mvnw.cmd
+
+# ================================
+# Logs
+# ================================
+logs/
+*.log
+Thumbs.db
+
+# ================================
+# Spring Boot configs (optional local only)
+# ================================
+application-local.properties
+application-dev.properties
+
+# ================================
+# Databases (if any local files exist)
+# ================================
+*.db
+*.sqlite
+
+# ================================
+# Temporary files
+# ================================
+*.tmp
+*.bak
+*.swp
